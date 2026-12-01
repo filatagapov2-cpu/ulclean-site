@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>UlClean — профессиональный клининг в Ульяновске (прототип, вариант Б)</title>
+<style>
+:root{--bg:#f6f2ea;--paper:#fffdf8;--ink:#13263a;--mu:#6a7684;--gold:#b8873a;--gold2:#8f6524;--navy:#13263a;--navy2:#1d3752;--ln:#e3dac8;--ok:#2f7d62}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0}
+.w{width:min(1180px,100% - 40px);margin:0 auto}
+.sf{font-family:'Bitstream Charter',Charter,Georgia,'DejaVu Serif',serif}
+.proto{position:fixed;left:12px;bottom:12px;z-index:60;background:var(--navy);color:#fff;font:600 11px Inter;letter-spacing:.12em;padding:6px 10px;border-radius:4px;opacity:.88}
+header{position:sticky;top:0;z-index:50;background:rgba(246,242,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;flex-direction:column;line-height:1}.logo b{font:700 24px Charter,Georgia,serif;letter-spacing:-.01em}.logo small{font-size:10px;letter-spacing:.24em;color:var(--gold2);margin-top:5px;font-weight:600}
+nav{display:flex;gap:28px;font-size:14px;font-weight:500;color:var(--mu)}nav a:hover{color:var(--ink)}
+.ph{display:flex;align-items:center;gap:16px}.ph b{white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 28px;font-weight:600;font-size:15px;letter-spacing:.02em;transition:.2s;border-radius:2px}
+.b1{background:var(--navy);color:#fff}.b1:hover{background:var(--navy2)}
+.b2{border:1.5px solid var(--navy);color:var(--navy);background:transparent}.b2:hover{background:var(--navy);color:#fff}
+.sm{height:44px;padding:0 20px;font-size:14px}
+.hero{padding:64px 0 56px}
+.hg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.ey{font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--gold2);text-transform:uppercase}
+h1{font:700 clamp(36px,4.6vw,60px)/1.06 Charter,Georgia,'DejaVu Serif',serif;letter-spacing:-.02em;margin:18px 0 18px}h1 em{color:var(--gold2)}
+.lead{font-size:18px;color:var(--mu);max-width:500px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 26px}
+.facts{display:flex;gap:30px;border-top:1px solid var(--ln);padding-top:20px}.facts b{font:700 30px Charter,Georgia,serif;display:block}.facts span{font-size:13px;color:var(--mu)}
+.pass{background:var(--paper);border:1px solid var(--ln);box-shadow:0 30px 60px rgba(19,38,58,.1);padding:26px;border-radius:4px;position:relative}
+.pass:before{content:"";position:absolute;inset:8px;border:1px solid var(--ln);pointer-events:none}
+.pass h3{font:700 20px Charter,Georgia,serif;margin-bottom:4px}.pass p.t{font-size:13px;color:var(--mu);margin-bottom:12px}
+.plan{width:100%;height:auto;display:block}
+.rm{fill:#fff;stroke:var(--navy);stroke-width:2;cursor:pointer;transition:.2s}.rm:hover{fill:#f3e6cf}.rm.on{fill:var(--gold);}
+.rl{font:600 13px Inter;fill:var(--navy);pointer-events:none}.rm.on+.rl{fill:#fff}
+section{padding:80px 0}
+h2{font:700 clamp(30px,3.6vw,44px)/1.1 Charter,Georgia,'DejaVu Serif',serif;letter-spacing:-.02em;margin:12px 0 14px}
+.sub{color:var(--mu);font-size:18px;max-width:620px}
+.dem{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;margin-top:38px;align-items:start}
+.rooms{display:grid;gap:10px}
+.rb{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;background:var(--paper);border:1px solid var(--ln);font-weight:600;text-align:left;border-radius:2px;transition:.2s;width:100%}
+.rb small{font-weight:500;color:var(--mu);font-size:13px}
+.rb.on{background:var(--navy);color:#fff;border-color:var(--navy)}.rb.on small{color:#c7d3df}
+.list{background:var(--paper);border:1px solid var(--ln);padding:30px;border-radius:2px;min-height:100%}
+.list h3{font:700 28px Charter,Georgia,serif;margin-bottom:4px}.list .d{color:var(--mu);margin-bottom:18px}
+.it{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px dashed var(--ln);font-weight:500}.it span:first-child:before{content:"✓";color:var(--ok);font-weight:800;margin-right:12px}.it b{white-space:nowrap;font-weight:600;color:var(--gold2)}
+.tb{width:100%;border-collapse:collapse;margin-top:34px;background:var(--paper);border:1px solid var(--ln)}
+.tb th,.tb td{padding:18px 20px;text-align:left;border-bottom:1px solid var(--ln);font-size:15px;vertical-align:top}.tb th{background:var(--navy);color:#fff;font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.tb td:first-child{font:700 20px Charter,Georgia,serif}.tb td b{color:var(--gold2);white-space:nowrap}
+.dk{background:var(--navy);color:#fff}.dk h2{color:#fff}.dk .sub{color:#b4c2d0}.dk .ey{color:#d8b06b}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:36px;border:1px solid rgba(255,255,255,.18)}
+.gc{padding:30px;border-right:1px solid rgba(255,255,255,.18)}.gc:last-child{border:0}.gc i{font:700 38px Charter,Georgia,serif;color:#d8b06b;font-style:normal}.gc h4{font:700 20px Charter,Georgia,serif;margin:10px 0 8px}.gc p{color:#b4c2d0;font-size:15px}
+.st{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:36px;position:relative}
+.sx{padding:0 22px 0 0}.sx .n{width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:700 18px Charter,Georgia,serif;position:relative;z-index:1}.sx h4{font:700 19px Charter,Georgia,serif;margin:16px 0 6px}.sx p{color:var(--mu);font-size:15px}
+.st:before{content:"";position:absolute;left:22px;right:22px;top:22px;height:1.5px;background:var(--ln)}
+.rv{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:34px}
+.rc{background:var(--paper);border:1px solid var(--ln);padding:30px;border-radius:2px}.rc .s{color:var(--gold);letter-spacing:4px}.rc p{font:italic 18px/1.55 Charter,Georgia,serif;margin:12px 0 16px}.rc b{font-size:14px}.rc small{color:var(--mu)}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.ci{display:grid;gap:18px;margin-top:24px}.ci b{display:block}.ci span{color:#b4c2d0;font-size:15px}
+form{background:var(--paper);color:var(--ink);padding:30px;display:grid;gap:12px;border-radius:2px}
+form h3{font:700 24px Charter,Georgia,serif}input{height:54px;border:1.5px solid var(--ln);padding:0 18px;font:16px Inter;width:100%;background:#fff;border-radius:2px}input:focus{outline:0;border-color:var(--gold)}
+.msg{display:none;color:var(--ok);font-weight:600;font-size:14px}
+footer{background:#0c1a29;color:#8c9bab;font-size:14px;padding:26px 0}
+.bar{display:none}
+@media(max-width:900px){.hg,.dem,.ct,.rv{grid-template-columns:1fr}nav{display:none}.ph .btn{display:none}.g3{grid-template-columns:1fr}.gc{border-right:0;border-bottom:1px solid rgba(255,255,255,.18)}.st{grid-template-columns:1fr 1fr;gap:26px 0}.st:before{display:none}section{padding:54px 0}.hero{padding:30px 0 34px}.proto{display:none}
+.cta .btn{flex:1}.tb thead{display:none}.tb,.tb tbody,.tb tr,.tb td{display:block;width:100%}.tb tr{border-bottom:1px solid var(--ln);padding:14px 0}.tb td{border:0;padding:4px 18px}.facts{gap:20px}
+.bar{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,248,.97);border-top:1px solid var(--ln)}.bar .btn{height:50px;padding:0}body{padding-bottom:70px}}
+@media(max-width:520px){.st{grid-template-columns:1fr}.logo b{font-size:21px}.ph b{font-size:14px}}
+body:not(.static) .a{animation:u .7s both}@keyframes u{from{opacity:0;transform:translateY(14px)}}
+</style></head><body>
+<div class="proto">ПРОТОТИП · ВАРИАНТ Б</div>
+<header><div class="w hd"><a class="logo" href="#"><b>UlClean</b><small>ПРОФЕССИОНАЛЬНЫЙ КЛИНИНГ</small></a>
+<nav><a href="#dem">Что входит</a><a href="#tar">Тарифы</a><a href="#kak">Как работаем</a><a href="#otz">Отзывы</a><a href="#zayavka">Контакты</a></nav>
+<div class="ph"><b>+7 (8422) 92-96-86</b><a class="btn b1 sm" href="#zayavka">Заказать уборку</a></div></div></header>
+
+<div class="hero"><div class="w hg">
+<div class="a"><span class="ey">Ульяновск · клининг по регламенту</span>
+<h1>Вы видите, <em>что именно</em> уберут в вашем доме</h1>
+<p class="lead">Нажмите на комнату и посмотрите состав работ с ценами. Никаких сюрпризов в день уборки.</p>
+<div class="cta"><a class="btn b1" href="#dem">Смотреть состав работ</a><a class="btn b2" href="tel:+78422929686">Позвонить</a></div>
+<div class="facts"><div><b>4,8</b><span>оценка клиентов</span></div><div><b>673</b><span>выполненных заказа</span></div><div><b>0 ₽</b><span>выезд и консультация</span></div></div></div>
+<div class="pass a"><h3>Паспорт уборки квартиры</h3><p class="t">Выберите комнату — справа появится состав работ</p>
+<svg class="plan" viewBox="0 0 420 300" role="img" aria-label="План квартиры">
+<g id="plan"><rect class="rm on" data-r="kitchen" x="10" y="10" width="170" height="120" rx="2"/><text class="rl" x="95" y="75" text-anchor="middle">Кухня</text>
+<rect class="rm" data-r="bath" x="180" y="10" width="95" height="120" rx="2"/><text class="rl" x="227" y="75" text-anchor="middle">Санузел</text>
+<rect class="rm" data-r="room" x="275" y="10" width="135" height="190" rx="2"/><text class="rl" x="342" y="108" text-anchor="middle">Комнаты</text>
+<rect class="rm" data-r="hall" x="10" y="130" width="265" height="70" rx="2"/><text class="rl" x="142" y="170" text-anchor="middle">Прихожая и коридор</text>
+<rect class="rm" data-r="after" x="10" y="200" width="400" height="90" rx="2"/><text class="rl" x="210" y="250" text-anchor="middle">Стены, потолки, полы по всей квартире</text></g></svg></div></div></div>
+
+<section id="dem" style="background:#fffdf8;border-block:1px solid var(--ln)"><div class="w"><span class="ey">Услуги</span><h2>Состав работ по комнатам</h2><p class="sub">Цены из прайса компании. Вы заранее знаете, что входит и сколько стоит.</p>
+<div class="dem"><div class="rooms" id="rooms"></div><div class="list" id="list"></div></div></div></section>
+
+<section id="tar"><div class="w"><span class="ey">Тарифы</span><h2>Четыре вида уборки</h2><p class="sub">Выберите подходящий формат. Точную цену назовём до приезда.</p>
+<table class="tb"><thead><tr><th>Тариф</th><th>Когда подходит</th><th>Цена</th></tr></thead><tbody>
+<tr><td>Экспресс</td><td>Перед приходом гостей и после возвращения из поездки: быстро навести визуальный порядок</td><td><b>от 2 000 ₽</b></td></tr>
+<tr><td>Стандартная</td><td>Все основные работы по наведению чистоты и порядка в квартире</td><td><b>от 4 000 ₽</b></td></tr>
+<tr><td>Генеральная</td><td>Глубокая чистка всей квартиры, включая труднодоступные места</td><td><b>от 300 ₽/м²</b></td></tr>
+<tr><td>После ремонта</td><td>Строительная пыль, следы краски и клея. После уборки можно жить</td><td><b>от 600 ₽/м²</b></td></tr></tbody></table></div></section>
+
+<section class="dk"><div class="w"><span class="ey">Гарантии</span><h2>Что мы берём на себя</h2>
+<div class="g3"><div class="gc"><i>01</i><h4>Возмещаем ущерб</h4><p>Работаем по строгому регламенту. Если что-то испортили, возмещаем из собственного резерва.</p></div><div class="gc"><i>02</i><h4>Проверенный персонал</h4><p>Собеседование, тестирование и проверка службой безопасности перед первым заказом.</p></div><div class="gc"><i>03</i><h4>Приезжаем в день заказа</h4><p>В удобное время, без опозданий. Выезд и консультация бесплатны.</p></div></div></div></section>
+
+<section id="kak"><div class="w"><span class="ey">Как работаем</span><h2>От звонка до чистой квартиры</h2>
+<div class="st"><div class="sx"><div class="n">1</div><h4>Заявка</h4><p>Звоните или оставьте заявку на сайте</p></div><div class="sx"><div class="n">2</div><h4>Детали и цена</h4><p>Специалист уточняет детали и называет стоимость</p></div><div class="sx"><div class="n">3</div><h4>Уборка</h4><p>Приезжаем вовремя, с оборудованием</p></div><div class="sx"><div class="n">4</div><h4>Приёмка</h4><p>Проверяете результат вместе с мастером</p></div></div></div></section>
+
+<section id="otz" style="background:#fffdf8;border-block:1px solid var(--ln)"><div class="w"><span class="ey">Отзывы</span><h2>Говорят клиенты</h2>
+<div class="rv"><div class="rc"><div class="s">★★★★★</div><p>«Перед рождением ребёнка заказывала генеральную уборку. Сразу объяснили, какие средства используют и насколько они безопасны для малыша».</p><b>Олейникова Надежда</b> <small>· уборка квартиры</small></div><div class="rc"><div class="s">★★★★★</div><p>«Заказываю регулярно. Делают чисто, на совесть и достаточно быстро. Всё привозят с собой».</p><b>Белова Ю.А.</b> <small>· уборка квартиры</small></div></div></div></section>
+
+<section id="zayavka" class="dk"><div class="w ct"><div><span class="ey">Контакты</span><h2>Оставьте заявку, перезвоним в течение дня</h2>
+<div class="ci"><div><b>+7 (8422) 92-96-86</b><span>Позвоните, если удобнее</span></div><div><b>zakaz@ulclean.ru</b><span>Для заявок и вопросов</span></div><div><b>г. Ульяновск, Московское шоссе, 32с1, офис 33</b><span>Выезжаем по всему городу</span></div></div></div>
+<form onsubmit="event.preventDefault();this.querySelector('.msg').style.display='block'"><h3>Заказать уборку</h3><input type="text" placeholder="Ваше имя" aria-label="Имя"><input type="tel" placeholder="Телефон" aria-label="Телефон"><button class="btn b1" type="submit">Отправить заявку</button><p class="msg">Это прототип: в рабочей версии заявка уйдёт вам в мессенджер и на почту.</p><p style="font-size:12px;color:var(--mu)">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p></form></div></section>
+<footer><div class="w">© UlClean, Ульяновск · Прототип сайта для согласования</div></footer>
+<div class="bar"><a class="btn b2" href="tel:+78422929686">Позвонить</a><a class="btn b1" href="#dem">Состав работ</a></div>
+<script>
+if(/static/.test(location.search))document.body.classList.add('static');
+const R={kitchen:{n:'Кухня',d:'Плита, холодильник, духовка, микроволновка и всё, что на кухне',i:[['Мойка холодильника','500 ₽'],['Мытьё духовки','500 ₽'],['Мытьё микроволновой печи','250 ₽'],['Генеральная уборка кухни (кроме техники)','от 1 500 ₽']]},
+bath:{n:'Санузел',d:'Сантехника, плитка и швы без налёта',i:[['Генеральная уборка санузла','1 200 ₽'],['Мытьё отопительных труб','200 ₽'],['Мойка радиатора','250 ₽']]},
+room:{n:'Комнаты',d:'Шторы, светильники, радиаторы и окна приборов',i:[['Снятие и развеска штор, тюля','350 ₽/полотно'],['Протирка осветительных приборов','300 ₽'],['Мойка радиатора','250 ₽'],['Мытьё отопительных труб','200 ₽']]},
+hall:{n:'Прихожая и коридор',d:'Входная зона, которую пачкают первой',i:[['Чистка пола роторной машиной','от 65 ₽/м²'],['Обеспыливание стен','от 20 ₽/м²']]},
+after:{n:'Стены, потолки, полы',d:'Работы по всей квартире, считаются по площади',i:[['Мытьё стен','от 60 ₽/м²'],['Обеспыливание стен','от 20 ₽/м²'],['Мойка потолка','от 70 ₽/м²'],['Чистка пола роторной машиной','от 65 ₽/м²']]}};
+const rb=document.getElementById('rooms'),ls=document.getElementById('list');
+Object.keys(R).forEach(k=>{const b=document.createElement('button');b.className='rb';b.dataset.r=k;b.innerHTML='<span>'+R[k].n+'</span><small>'+R[k].i.length+' вида работ</small>';rb.appendChild(b)});
+function sel(k){document.querySelectorAll('.rb').forEach(x=>x.classList.toggle('on',x.dataset.r===k));document.querySelectorAll('.rm').forEach(x=>x.classList.toggle('on',x.dataset.r===k));
+const r=R[k];ls.innerHTML='<h3>'+r.n+'</h3><p class="d">'+r.d+'</p>'+r.i.map(x=>'<div class="it"><span>'+x[0]+'</span><b>'+x[1]+'</b></div>').join('')+'<a class="btn b1" style="margin-top:22px" href="#zayavka">Заказать уборку</a>'}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-r]');if(t)sel(t.dataset.r)});sel('kitchen');
+</script></body></html>

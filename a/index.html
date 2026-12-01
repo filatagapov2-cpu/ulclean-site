@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>UlClean — профессиональный клининг в Ульяновске (прототип, вариант А)</title>
+<style>
+:root{--bg:#f3f8fa;--card:#fff;--ink:#0b2535;--mu:#56707f;--tl:#0e9aa7;--tl2:#0a7480;--mint:#d8f1ef;--am:#ffb020;--am2:#e89a00;--ln:#dbe7ec}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font:16px/1.55 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0}
+.w{width:min(1180px,100% - 40px);margin:0 auto}
+.proto{position:fixed;left:12px;bottom:12px;z-index:60;background:#0b2535;color:#fff;font:600 11px Inter;letter-spacing:.12em;padding:6px 10px;border-radius:99px;opacity:.85}
+header{position:sticky;top:0;z-index:50;background:rgba(243,248,250,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font:800 22px Inter;letter-spacing:-.03em}
+.logo i{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--tl),#38c6c0);display:grid;place-items:center}
+.logo i svg{width:20px;height:20px}
+nav{display:flex;gap:26px;font-weight:500;color:var(--mu);font-size:15px}nav a:hover{color:var(--ink)}
+.ph{display:flex;align-items:center;gap:14px}.ph b{font-weight:700;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 26px;border-radius:14px;font-weight:700;font-size:16px;transition:.2s}
+.b1{background:var(--am);color:#2a1d00;box-shadow:0 10px 24px rgba(255,176,32,.35)}.b1:hover{background:var(--am2);transform:translateY(-2px)}
+.b2{background:#fff;color:var(--ink);border:1.5px solid var(--ln)}.b2:hover{border-color:var(--tl)}
+.sm{height:44px;padding:0 18px;font-size:14px}
+.hero{padding:56px 0 40px;background:radial-gradient(60% 80% at 90% 0%,var(--mint),transparent 70%)}
+.hg{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.tag{display:inline-flex;gap:8px;align-items:center;background:var(--mint);color:var(--tl2);font-weight:700;font-size:13px;padding:7px 14px;border-radius:99px}
+h1{font:800 clamp(34px,4.6vw,58px)/1.04 Inter;letter-spacing:-.035em;margin:18px 0 16px}h1 em{font-style:normal;color:var(--tl)}
+.lead{font-size:19px;color:var(--mu);max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}
+.kp{display:flex;gap:34px;margin-top:8px}.kp b{font:800 34px Inter;letter-spacing:-.03em;display:block;color:var(--tl2)}.kp span{font-size:13px;color:var(--mu)}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:24px;padding:28px;box-shadow:0 24px 60px rgba(11,37,53,.08)}
+.hero .card h3{font:800 22px Inter;letter-spacing:-.02em}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.pill{padding:10px 16px;border-radius:12px;background:var(--bg);border:1.5px solid var(--ln);font-weight:600;font-size:14px;color:var(--mu)}
+.pill.on{background:var(--tl);border-color:var(--tl);color:#fff}
+.rng{width:100%;accent-color:var(--tl);margin:6px 0}
+.row{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:var(--mu)}.row b{color:var(--ink);font-size:16px}
+.sum{display:flex;justify-content:space-between;align-items:center;margin:18px 0 14px;padding:16px 18px;border-radius:16px;background:var(--mint)}
+.sum small{display:block;color:var(--tl2);font-weight:600;font-size:12px}.sum b{font:800 32px Inter;letter-spacing:-.03em}
+section{padding:72px 0}
+.eyebrow{font-weight:700;color:var(--tl);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+h2{font:800 clamp(28px,3.4vw,42px)/1.1 Inter;letter-spacing:-.03em;margin:10px 0 14px}
+.sub{color:var(--mu);font-size:18px;max-width:640px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0 22px}
+.tab{padding:13px 22px;border-radius:14px;background:#fff;border:1.5px solid var(--ln);font-weight:700;color:var(--mu)}
+.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.panel{display:none;grid-template-columns:1fr 1fr;gap:32px;align-items:stretch}.panel.on{display:grid}
+.pl{background:#fff;border:1px solid var(--ln);border-radius:24px;padding:32px}
+.pl h3{font:800 28px Inter;letter-spacing:-.02em}.pl .pr{font:800 40px Inter;color:var(--tl2);letter-spacing:-.03em;margin:8px 0 4px}.pl p{color:var(--mu)}
+.ck{list-style:none;margin-top:18px;display:grid;gap:10px}.ck li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+.ck li:before{content:"";flex:none;width:22px;height:22px;border-radius:7px;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a7480' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E") center/14px no-repeat}
+.pr2{border-radius:24px;overflow:hidden;position:relative;min-height:320px;background:linear-gradient(135deg,#bfe7e6,#e9f7f6);display:grid;place-items:center;text-align:center;padding:24px;color:var(--tl2)}
+.pr2 span{font-weight:700;font-size:13px;letter-spacing:.1em}
+.pr2 svg{width:120px;height:120px;opacity:.9;margin-bottom:12px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+.st{background:#fff;border:1px solid var(--ln);border-radius:20px;padding:24px}.st .n{font:800 15px Inter;color:var(--tl);letter-spacing:.1em}.st h4{font:700 19px Inter;margin:10px 0 6px}.st p{color:var(--mu);font-size:15px}
+.calc{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;margin-top:34px;align-items:start}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.opt{display:flex;gap:12px;align-items:center;padding:14px 16px;border:1.5px solid var(--ln);border-radius:14px;background:#fff;cursor:pointer;font-size:14.5px;font-weight:500;user-select:none}
+.opt input{accent-color:var(--tl);width:18px;height:18px;flex:none}.opt span{flex:1}.opt em{font-style:normal;color:var(--mu);font-size:13px;white-space:nowrap}
+.opt:has(input:checked){border-color:var(--tl);background:var(--mint)}
+.dk{background:var(--ink);color:#fff}.dk .sub{color:#a9c0cc}.dk h2{color:#fff}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.gc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:26px}.gc h4{font:700 19px Inter;margin-bottom:8px}.gc p{color:#a9c0cc;font-size:15px}
+.rv{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.rc{background:#fff;border:1px solid var(--ln);border-radius:20px;padding:26px}.rc .s{color:var(--am);letter-spacing:3px;font-size:18px}.rc p{margin:10px 0 14px;color:#2d4655}.rc b{font-size:14px}.rc small{color:var(--mu)}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.ci{display:grid;gap:16px;margin-top:22px}.ci div{display:flex;gap:14px}.ci b{display:block}.ci span{color:#a9c0cc}
+form{display:grid;gap:12px}input[type=text],input[type=tel]{height:54px;border-radius:14px;border:1.5px solid var(--ln);padding:0 18px;font:16px Inter;width:100%}
+input:focus{outline:0;border-color:var(--tl)}.msg{display:none;color:var(--tl2);font-weight:600}
+footer{background:#071a26;color:#7d98a6;font-size:14px;padding:26px 0}
+.bar{display:none}
+.rv-i{opacity:1}
+@media(max-width:900px){.hg,.panel.on,.calc,.ct,.rv{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr}nav{display:none}.ph .btn{display:none}section{padding:52px 0}.hero{padding:28px 0 28px}.pr2{min-height:200px}
+.cta .btn{flex:1}.proto{display:none}.bar{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--ln)}
+.bar .btn{height:50px;padding:0}body{padding-bottom:70px}.opts{grid-template-columns:1fr}.kp{gap:22px}.lead{font-size:17px}}
+@media(max-width:520px){.grid4{grid-template-columns:1fr}.logo{font-size:20px}.ph b{font-size:14px}}
+body:not(.static) .rv-i{animation:u .7s both}@keyframes u{from{opacity:0;transform:translateY(14px)}}
+</style></head><body>
+<div class="proto">ПРОТОТИП · ВАРИАНТ А</div>
+<header><div class="w hd"><a class="logo" href="#"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18 9l-4.2 1.6L12 15l-1.8-4.4L6 9l4.2-1.4z"/><path d="M18.5 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></i>UlClean</a>
+<nav><a href="#uslugi">Услуги</a><a href="#calc">Расчёт</a><a href="#kak">Как работаем</a><a href="#otz">Отзывы</a><a href="#zayavka">Контакты</a></nav>
+<div class="ph"><b>+7 (8422) 92-96-86</b><a class="btn b1 sm" href="#zayavka">Заказать уборку</a></div></div></header>
+
+<div class="hero"><div class="w hg">
+<div class="rv-i"><span class="tag">● Ульяновск · выезд в день заказа</span>
+<h1>Чистота в квартире <em>по регламенту</em>, а не «как получится»</h1>
+<p class="lead">Профессиональный клининг: понятные тарифы, цена до приезда, ущерб возмещаем из собственного резерва.</p>
+<div class="cta"><a class="btn b1" href="#calc">Рассчитать за минуту</a><a class="btn b2" href="tel:+78422929686">Позвонить</a></div>
+<div class="kp"><div><b>4,8</b><span>оценка клиентов</span></div><div><b>673</b><span>выполненных заказа</span></div><div><b>0 ₽</b><span>выезд и консультация</span></div></div></div>
+<div class="card rv-i" id="hc"><h3>Сколько стоит уборка?</h3>
+<div class="pills" data-t><button class="pill" data-k="2000" data-m="0">Экспресс</button><button class="pill on" data-k="4000" data-m="0">Стандартная</button><button class="pill" data-k="0" data-m="300">Генеральная</button><button class="pill" data-k="0" data-m="600">После ремонта</button></div>
+<div class="row"><span>Площадь квартиры</span><b><span data-a>54</span> м²</b></div><input class="rng" type="range" min="20" max="200" value="54" data-r>
+<div class="sum"><div><small>ОРИЕНТИРОВОЧНО</small><b>от <span data-s>4 000</span> ₽</b></div><div style="text-align:right;color:var(--tl2);font-size:13px;font-weight:600">точную цену<br>назовём до приезда</div></div>
+<a class="btn b1" style="width:100%" href="#zayavka">Заказать по этой цене</a></div></div></div>
+
+<section id="uslugi"><div class="w"><span class="eyebrow">Услуги</span><h2>Выберите, что нужно вашему дому</h2><p class="sub">У каждой уборки свой состав работ и своя цена. Видно, за что вы платите.</p>
+<div class="tabs" data-tabs><button class="tab on" data-p="0">Экспресс</button><button class="tab" data-p="1">Стандартная</button><button class="tab" data-p="2">Генеральная</button><button class="tab" data-p="3">После ремонта</button></div>
+<div class="panel on" data-pn="0"><div class="pl"><h3>Экспресс-уборка</h3><div class="pr">от 2 000 ₽</div><p>Быстро навести порядок перед гостями или после поездки.</p><ul class="ck"><li>Пылесос и влажная уборка полов</li><li>Протирка поверхностей и мебели</li><li>Кухня: раковина, плита снаружи</li><li>Санузел: сантехника и зеркала</li></ul></div><div class="pr2"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><br><span>ФОТО «ДО / ПОСЛЕ»<br>вставим ваши работы</span></div></div></div>
+<div class="panel" data-pn="1"><div class="pl"><h3>Стандартная уборка</h3><div class="pr">от 4 000 ₽</div><p>Все основные работы по порядку и чистоте в квартире.</p><ul class="ck"><li>Всё из экспресс-уборки</li><li>Мытьё плитки, раковин, ванны, унитаза</li><li>Мытьё зеркал и стеклянных поверхностей</li><li>Вынос мусора, протирка дверей и плинтусов</li></ul></div><div class="pr2"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1H4a1 1 0 01-1-1z"/></svg><br><span>ФОТО «ДО / ПОСЛЕ»<br>вставим ваши работы</span></div></div></div>
+<div class="panel" data-pn="2"><div class="pl"><h3>Генеральная уборка</h3><div class="pr">от 300 ₽/м²</div><p>Глубокая чистка всей квартиры, включая труднодоступные места.</p><ul class="ck"><li>Мытьё стен, дверей, плинтусов</li><li>Кухня: плита, вытяжка, шкафы снаружи</li><li>Санузел: налёт, швы, смесители</li><li>Радиаторы, отопительные трубы, светильники</li></ul></div><div class="pr2"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18 9l-4.2 1.6L12 15l-1.8-4.4L6 9l4.2-1.4z"/></svg><br><span>ФОТО «ДО / ПОСЛЕ»<br>вставим ваши работы</span></div></div></div>
+<div class="panel" data-pn="3"><div class="pl"><h3>Уборка после ремонта</h3><div class="pr">от 600 ₽/м²</div><p>Убираем строительную пыль и следы работ. Можно въезжать.</p><ul class="ck"><li>Удаление строительной пыли со всех поверхностей</li><li>Мытьё окон, рам и подоконников</li><li>Очистка от следов краски, клея, затирки</li><li>Чистка пола роторной машиной</li></ul></div><div class="pr2"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3l7 7-4 4-7-7zM10 7L3 14l4 4 7-7"/></svg><br><span>ФОТО «ДО / ПОСЛЕ»<br>вставим ваши работы</span></div></div></div>
+</div></section>
+
+<section id="calc" style="background:#fff"><div class="w"><span class="eyebrow">Расчёт</span><h2>Соберите свою уборку и увидите цену</h2><p class="sub">Отметьте дополнительные работы. Цены из вашего прайса, итог ориентировочный.</p>
+<div class="calc"><div><div class="pills" data-t2><button class="pill" data-k="2000" data-m="0">Экспресс</button><button class="pill on" data-k="4000" data-m="0">Стандартная</button><button class="pill" data-k="0" data-m="300">Генеральная</button><button class="pill" data-k="0" data-m="600">После ремонта</button></div>
+<div class="row"><span>Площадь</span><b><span data-a2>54</span> м²</b></div><input class="rng" type="range" min="20" max="200" value="54" data-r2>
+<div class="opts" data-o>
+<label class="opt"><input type="checkbox" data-p="500"><span>Мойка холодильника</span><em>500 ₽</em></label>
+<label class="opt"><input type="checkbox" data-p="500"><span>Мытьё духовки</span><em>500 ₽</em></label>
+<label class="opt"><input type="checkbox" data-p="250"><span>Мытьё микроволновой печи</span><em>250 ₽</em></label>
+<label class="opt"><input type="checkbox" data-p="1500"><span>Генеральная уборка кухни</span><em>от 1 500 ₽</em></label>
+<label class="opt"><input type="checkbox" data-p="1200"><span>Генеральная уборка санузла</span><em>1 200 ₽</em></label>
+<label class="opt"><input type="checkbox" data-p="350"><span>Снятие и развеска штор</span><em>350 ₽/полотно</em></label>
+<label class="opt"><input type="checkbox" data-p="250"><span>Мойка радиатора</span><em>250 ₽</em></label>
+<label class="opt"><input type="checkbox" data-p="300"><span>Протирка светильников</span><em>300 ₽</em></label>
+</div></div>
+<div class="card" style="position:sticky;top:90px"><div class="row"><span>Тариф</span><b data-tn>Стандартная</b></div><div class="row" style="margin-top:8px"><span>Дополнительно</span><b data-ac>0 ₽</b></div>
+<div class="sum"><div><small>ИТОГО ОРИЕНТИРОВОЧНО</small><b>от <span data-t>4 000</span> ₽</b></div></div><a class="btn b1" style="width:100%" href="#zayavka">Отправить расчёт мастеру</a><p style="font-size:13px;color:var(--mu);margin-top:12px">Точную цену назовём после короткого звонка. Выезд и консультация бесплатно.</p></div></div></div></section>
+
+<section id="kak"><div class="w"><span class="eyebrow">Как работаем</span><h2>Четыре шага до чистой квартиры</h2>
+<div class="grid4"><div class="st"><div class="n">01</div><h4>Заявка</h4><p>Звоните или оставьте заявку на сайте</p></div><div class="st"><div class="n">02</div><h4>Уточняем детали</h4><p>Специалист связывается с вами и называет цену</p></div><div class="st"><div class="n">03</div><h4>Приезжаем вовремя</h4><p>В назначенное время, с оборудованием</p></div><div class="st"><div class="n">04</div><h4>Принимаете работу</h4><p>Проверяете результат вместе с мастером</p></div></div></div></section>
+
+<section class="dk"><div class="w"><span class="eyebrow" style="color:#5fd4d0">Гарантии</span><h2>Почему нам доверяют квартиры</h2>
+<div class="g3"><div class="gc"><h4>Возмещаем ущерб</h4><p>Каждый заказ по строгому регламенту. Если что-то испортили, возмещаем из собственного резерва.</p></div><div class="gc"><h4>Проверенный персонал</h4><p>Каждый сотрудник проходит собеседование, тестирование и проверку службой безопасности.</p></div><div class="gc"><h4>Приезжаем в день заказа</h4><p>В удобное время и без опозданий. Сразу приступаем к работе.</p></div></div></div></section>
+
+<section id="otz"><div class="w"><span class="eyebrow">Отзывы</span><h2>Что говорят клиенты</h2>
+<div class="rv"><div class="rc"><div class="s">★★★★★</div><p>Перед рождением ребёнка заказывала генеральную уборку. Сразу объяснили, какие средства используют и насколько они безопасны для малыша. Чистота потрясающая!</p><b>Олейникова Надежда</b> <small>· уборка квартиры</small></div><div class="rc"><div class="s">★★★★★</div><p>Заказываю регулярно генеральную уборку всей квартиры. Делают чисто, на совесть и достаточно быстро. Всё привозят с собой.</p><b>Белова Ю.А.</b> <small>· уборка квартиры</small></div></div></div></section>
+
+<section id="zayavka" class="dk"><div class="w ct"><div><span class="eyebrow" style="color:#5fd4d0">Контакты</span><h2>Оставьте заявку, перезвоним в течение дня</h2>
+<div class="ci"><div><span style="color:#5fd4d0">☎</span><p><b>+7 (8422) 92-96-86</b><span>Позвоните, если удобнее</span></p></div><div><span style="color:#5fd4d0">✉</span><p><b>zakaz@ulclean.ru</b><span>Для заявок и вопросов</span></p></div><div><span style="color:#5fd4d0">⌂</span><p><b>г. Ульяновск, Московское шоссе, 32с1, офис 33</b><span>Выезжаем по всему городу</span></p></div></div></div>
+<form class="card" onsubmit="event.preventDefault();this.querySelector('.msg').style.display='block'"><h3 style="font:800 22px Inter;color:var(--ink)">Заказать уборку</h3><input type="text" placeholder="Ваше имя" aria-label="Имя"><input type="tel" placeholder="Телефон" aria-label="Телефон"><button class="btn b1" type="submit">Отправить заявку</button><p class="msg">Это прототип: в рабочей версии заявка уйдёт вам в мессенджер и на почту.</p><p style="font-size:12px;color:var(--mu)">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p></form></div></section>
+<footer><div class="w">© UlClean, Ульяновск · Прототип сайта для согласования</div></footer>
+<div class="bar"><a class="btn b2" href="tel:+78422929686">Позвонить</a><a class="btn b1" href="#calc">Рассчитать цену</a></div>
+<script>
+if(/static/.test(location.search))document.body.classList.add('static');
+const fm=n=>n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+function calc(base,pk,pm,a){return pk>0?pk:Math.max(pm*a,0)}
+const hs=document.querySelector('[data-t]'),hr=document.querySelector('[data-r]'),ha=document.querySelector('[data-a]'),hsum=document.querySelector('[data-s]');
+let hk=4000,hm=0;
+function hu(){ha.textContent=hr.value;hsum.textContent=fm(calc(0,hk,hm,+hr.value))}
+hs.addEventListener('click',e=>{const b=e.target.closest('.pill');if(!b)return;hs.querySelectorAll('.pill').forEach(x=>x.classList.remove('on'));b.classList.add('on');hk=+b.dataset.k;hm=+b.dataset.m;hu()});hr.oninput=hu;hu();
+const s2=document.querySelector('[data-t2]'),r2=document.querySelector('[data-r2]');let k2=4000,m2=0,tn='Стандартная';
+function u2(){document.querySelector('[data-a2]').textContent=r2.value;let ad=0;document.querySelectorAll('[data-o] input:checked').forEach(i=>ad+=+i.dataset.p);
+document.querySelector('[data-ac]').textContent=fm(ad)+' ₽';document.querySelector('[data-tn]').textContent=tn;document.querySelector('[data-t]:not(.pills)')}
+const tt=document.querySelector('.calc [data-t]');
+function u3(){document.querySelector('[data-a2]').textContent=r2.value;let ad=0;document.querySelectorAll('[data-o] input:checked').forEach(i=>ad+=+i.dataset.p);
+document.querySelector('[data-ac]').textContent=fm(ad)+' ₽';document.querySelector('[data-tn]').textContent=tn;document.querySelector('.calc .sum span[data-t]')}
+document.querySelectorAll('.calc .sum b span')[0].setAttribute('id','tot');
+function up(){document.querySelector('[data-a2]').textContent=r2.value;let ad=0;document.querySelectorAll('[data-o] input:checked').forEach(i=>ad+=+i.dataset.p);
+document.querySelector('[data-ac]').textContent=fm(ad)+' ₽';document.querySelector('[data-tn]').textContent=tn;document.getElementById('tot').textContent=fm(calc(0,k2,m2,+r2.value)+ad)}
+s2.addEventListener('click',e=>{const b=e.target.closest('.pill');if(!b)return;s2.querySelectorAll('.pill').forEach(x=>x.classList.remove('on'));b.classList.add('on');k2=+b.dataset.k;m2=+b.dataset.m;tn=b.textContent;up()});
+r2.oninput=up;document.querySelectorAll('[data-o] input').forEach(i=>i.onchange=up);up();
+document.querySelector('[data-tabs]').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('[data-pn]').forEach(p=>p.classList.toggle('on',p.dataset.pn===b.dataset.p))});
+</script></body></html>
