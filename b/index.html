@@ -7,7 +7,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2313263a'/%3E%3Cpath d='M16 6l2.2 6 6 2.2-6 2.2L16 22.4l-2.2-6-6-2.2 6-2.2z' fill='%23d8b06b'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="premium.css?v=1796116617">
+<link rel="stylesheet" href="premium.css?v=1796116831">
 <script>document.documentElement.classList.add('js');if(/static/.test(location.search))document.documentElement.classList.add('static')</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"UlClean","description":"Профессиональный клининг в Ульяновске","telephone":"+7 8422 92-96-86","address":{"@type":"PostalAddress","addressLocality":"Ульяновск","streetAddress":"Московское шоссе, 32с1, офис 33","addressCountry":"RU"}}</script>
 </head><body>
@@ -47,12 +47,16 @@
 <div class="ba" id="bas" data-r><div class="lb l1">ДО</div><div class="lb l2">ПОСЛЕ</div><div class="hl"></div><div class="kn" aria-hidden="true">◀▶</div><input type="range" min="0" max="100" value="50" aria-label="Сравнить до и после" id="bar"></div>
 <p class="note">Иллюстрация. На этом месте будут фотографии ваших работ до и после.</p></div></section>
 
-<section id="calc" class="wz"><div class="w"><span class="ey" data-r>Расчёт</span><h2 data-r>Соберите уборку и увидите цену</h2><p class="sub" data-r>Четыре коротких шага: вид уборки, квартира, работы, заявка. Цена считается сразу.</p>
-<div class="win" id="win" role="group" aria-label="Расчёт стоимости уборки">
-<div class="wh"><div class="wt"><b>Ваш заказ</b><span id="wst">Шаг 1 из 4</span></div><div class="sp" id="sp" role="tablist"></div></div>
-<div class="wb"><div class="wc" id="wz"></div>
-<aside class="wr" aria-label="Состав заказа"><h4>СОСТАВ ЗАКАЗА</h4><div id="sl"></div><p class="nt">Точную цену назовём после короткого звонка, до приезда. Выезд и консультация бесплатно.</p></aside></div>
-<div class="wf"><button type="button" class="btn b2" id="pv">← Назад</button><div class="tot"><small>ИТОГО ОРИЕНТИРОВОЧНО</small><b id="tt">от 4 000 ₽</b><span class="sr" id="ta" aria-live="polite"></span></div><button type="button" class="btn bg" id="nx">Далее →</button></div></div></div></section>
+<section id="calc" class="wz"><div class="w"><span class="ey" data-r>Расчёт</span><h2 data-r>Соберите уборку и увидите цену</h2><p class="sub" data-r>Выберите вид уборки и добавьте нужные работы в заказ. Цена считается сразу.</p>
+<div class="win" id="win" role="group" aria-label="Заказ уборки">
+<div class="wh"><div class="pm"><label class="pa"><span>Площадь</span><input type="range" id="ar" min="20" max="200" value="54" aria-label="Площадь, м²"><b><i id="av">54</i> м²</b></label>
+<div class="pc"><span>Комнат</span><div class="stp" data-k="rooms"><button type="button" data-d="-1" aria-label="Меньше комнат">−</button><b>2</b><button type="button" data-d="1" aria-label="Больше комнат">+</button></div></div>
+<div class="pc"><span>Санузлов</span><div class="stp" data-k="baths"><button type="button" data-d="-1" aria-label="Меньше санузлов">−</button><b>1</b><button type="button" data-d="1" aria-label="Больше санузлов">+</button></div></div></div></div>
+<div class="wb"><div class="wc" id="wc"><div class="ct2" id="ct2" role="tablist" aria-label="Разделы меню"></div><div id="mn"></div></div>
+<aside class="cart" id="cart" aria-label="Корзина"><div class="ch"><b id="cht">Ваш заказ</b><button type="button" class="cx" id="cx" aria-label="Закрыть корзину">×</button></div>
+<div class="cb" id="cb"></div>
+<div class="cf2"><div class="tot"><small>ИТОГО ОРИЕНТИРОВОЧНО</small><b id="tt">от 4 000 ₽</b><span class="sr" id="ta" aria-live="polite"></span></div><button type="button" class="btn bg" id="nx">Оформить заказ →</button></div></aside><div class="wbk" id="wbk"></div></div>
+<div class="mb"><button type="button" class="mbc" id="mbc"><span id="mbn">Корзина · 1</span><b id="mbt">от 4 000 ₽</b></button><button type="button" class="btn bg" id="mbg">Оформить заказ →</button></div></div></section>
 
 <section id="gar" class="dk"><div class="w"><span class="ey" data-r>Гарантии</span><h2 data-r>Что мы берём на себя</h2>
 <div class="bn"><div class="bc w3" data-r><i>01</i><h4>Возмещаем ущерб</h4><p>Работаем по строгому регламенту. Если что-то испортили, возмещаем ущерб полностью из собственного резерва.</p></div>
@@ -81,4 +85,4 @@
 </main>
 <footer><div class="w">© UlClean, Ульяновск · Прототип сайта для согласования</div></footer>
 <div class="bar"><a class="btn b2" href="tel:+78422929686">Позвонить</a><a class="btn b1" href="#calc">Рассчитать цену</a></div>
-<script>window.ULC_CONFIG={endpoint:""}</script><script src="premium.js?v=1796116617"></script></body></html>
+<script>window.ULC_CONFIG={endpoint:""}</script><script src="premium.js?v=1796116831"></script></body></html>
