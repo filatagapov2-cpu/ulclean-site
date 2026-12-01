@@ -65,10 +65,10 @@ footer{background:#0c1a29;color:#8c9bab;font-size:14px;padding:26px 0}
 .bar{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,248,.97);border-top:1px solid var(--ln)}.bar .btn{height:50px;padding:0}body{padding-bottom:70px}}
 @media(max-width:520px){.logo small{display:none}.st{grid-template-columns:1fr}.logo b{font-size:21px}.ph b{font-size:14px}}
 body:not(.static) .a{animation:u .7s both}@keyframes u{from{opacity:0;transform:translateY(14px)}}
-</style></head><body>
+</style><link rel="stylesheet" href="../shared/ulc-calc.css"></head><body>
 <div class="proto">ПРОТОТИП · ВАРИАНТ Б</div>
 <header><div class="w hd"><a class="logo" href="#"><b>UlClean</b><small>ПРОФЕССИОНАЛЬНЫЙ КЛИНИНГ</small></a>
-<nav><a href="#dem">Что входит</a><a href="#tar">Тарифы</a><a href="#kak">Как работаем</a><a href="#otz">Отзывы</a><a href="#zayavka">Контакты</a></nav>
+<nav><a href="#dem">Что входит</a><a href="#calc">Расчёт</a><a href="#tar">Тарифы</a><a href="#kak">Как работаем</a><a href="#otz">Отзывы</a><a href="#zayavka">Контакты</a></nav>
 <div class="ph"><b>+7 (8422) 92-96-86</b><a class="btn b1 sm" href="#zayavka">Заказать уборку</a></div></div></header>
 
 <div class="hero"><div class="w hg">
@@ -87,6 +87,8 @@ body:not(.static) .a{animation:u .7s both}@keyframes u{from{opacity:0;transform:
 
 <section id="dem" style="background:#fffdf8;border-block:1px solid var(--ln)"><div class="w"><span class="ey">Услуги</span><h2>Состав работ по комнатам</h2><p class="sub">Цены из прайса компании. Вы заранее знаете, что входит и сколько стоит.</p>
 <div class="dem"><div class="rooms" id="rooms"></div><div class="list" id="list"></div></div></div></section>
+<section id="calc" style="background:var(--bg)"><div class="w"><span class="ey">Расчёт</span><h2>Соберите уборку и увидите цену</h2><p class="sub">Площадь, комнаты, нужные работы. Цена считается сразу, заявка уходит мастеру в Telegram.</p><div id="ulc-calc" style="margin-top:30px;--bg:#fffdf8;--ink:#13263a;--mu:#6a7684;--acc:#b8873a;--accs:#f3e8d2;--btn:#13263a;--btnt:#fff;--ln:#e3dac8;--card:#fffdf8;--r:2px;--ff:Inter,system-ui,sans-serif"></div></div></section>
+
 
 <section id="tar"><div class="w"><span class="ey">Тарифы</span><h2>Четыре вида уборки</h2><p class="sub">Выберите подходящий формат. Точную цену назовём до приезда.</p>
 <table class="tb"><thead><tr><th>Тариф</th><th>Когда подходит</th><th>Цена</th></tr></thead><tbody>
@@ -106,7 +108,7 @@ body:not(.static) .a{animation:u .7s both}@keyframes u{from{opacity:0;transform:
 
 <section id="zayavka" class="dk"><div class="w ct"><div><span class="ey">Контакты</span><h2>Оставьте заявку, перезвоним в течение дня</h2>
 <div class="ci"><div><b>+7 (8422) 92-96-86</b><span>Позвоните, если удобнее</span></div><div><b>zakaz@ulclean.ru</b><span>Для заявок и вопросов</span></div><div><b>г. Ульяновск, Московское шоссе, 32с1, офис 33</b><span>Выезжаем по всему городу</span></div></div></div>
-<form onsubmit="event.preventDefault();this.querySelector('.msg').style.display='block'"><h3>Заказать уборку</h3><input type="text" placeholder="Ваше имя" aria-label="Имя"><input type="tel" placeholder="Телефон" aria-label="Телефон"><button class="btn b1" type="submit">Отправить заявку</button><p class="msg">Это прототип: в рабочей версии заявка уйдёт вам в мессенджер и на почту.</p><p style="font-size:12px;color:var(--mu)">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p></form></div></section>
+<form onsubmit="event.preventDefault();var f=this,m=f.querySelector('.msg'),i=f.querySelectorAll('input');(window.ULC?ULC.send(i[0].value,i[1].value):Promise.resolve({demo:1})).then(function(r){m.textContent=r.demo?'Прототип: так заявка (с вашим расчётом) придёт в Telegram.':'Заявка отправлена. Перезвоним в течение дня.';m.style.display='block'})"><h3>Заказать уборку</h3><input type="text" placeholder="Ваше имя" aria-label="Имя"><input type="tel" placeholder="Телефон" aria-label="Телефон"><button class="btn b1" type="submit">Отправить заявку</button><p class="msg"></p><p style="font-size:12px;color:var(--mu)">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p></form></div></section>
 <footer><div class="w">© UlClean, Ульяновск · Прототип сайта для согласования</div></footer>
 <div class="bar"><a class="btn b2" href="tel:+78422929686">Позвонить</a><a class="btn b1" href="#dem">Состав работ</a></div>
 <script>
@@ -121,4 +123,4 @@ Object.keys(R).forEach(k=>{const b=document.createElement('button');b.className=
 function sel(k){document.querySelectorAll('.rb').forEach(x=>x.classList.toggle('on',x.dataset.r===k));document.querySelectorAll('.rm').forEach(x=>x.classList.toggle('on',x.dataset.r===k));
 const r=R[k];ls.innerHTML='<h3>'+r.n+'</h3><p class="d">'+r.d+'</p>'+r.i.map(x=>'<div class="it"><span>'+x[0]+'</span><b>'+x[1]+'</b></div>').join('')+'<a class="btn b1" style="margin-top:22px" href="#zayavka">Заказать уборку</a>'}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-r]');if(t)sel(t.dataset.r)});sel('kitchen');
-</script></body></html>
+</script><script>window.ULC_CONFIG={endpoint:""}</script><script src="../shared/ulc-calc.js"></script></body></html>

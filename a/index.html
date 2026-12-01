@@ -74,7 +74,7 @@ footer{background:#071a26;color:#7d98a6;font-size:14px;padding:26px 0}
 .bar .btn{height:50px;padding:0}body{padding-bottom:70px}.opts{grid-template-columns:1fr}.kp{gap:22px}.lead{font-size:17px}}
 @media(max-width:520px){.grid4{grid-template-columns:1fr}.logo{font-size:20px}.ph b{font-size:14px}}
 body:not(.static) .rv-i{animation:u .7s both}@keyframes u{from{opacity:0;transform:translateY(14px)}}
-</style></head><body>
+</style><link rel="stylesheet" href="../shared/ulc-calc.css"></head><body>
 <div class="proto">ПРОТОТИП · ВАРИАНТ А</div>
 <header><div class="w hd"><a class="logo" href="#"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18 9l-4.2 1.6L12 15l-1.8-4.4L6 9l4.2-1.4z"/><path d="M18.5 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></i>UlClean</a>
 <nav><a href="#uslugi">Услуги</a><a href="#calc">Расчёт</a><a href="#kak">Как работаем</a><a href="#otz">Отзывы</a><a href="#zayavka">Контакты</a></nav>
@@ -100,21 +100,7 @@ body:not(.static) .rv-i{animation:u .7s both}@keyframes u{from{opacity:0;transfo
 <div class="panel" data-pn="3"><div class="pl"><h3>Уборка после ремонта</h3><div class="pr">от 600 ₽/м²</div><p>Убираем строительную пыль и следы работ. Можно въезжать.</p><ul class="ck"><li>Удаление строительной пыли со всех поверхностей</li><li>Мытьё окон, рам и подоконников</li><li>Очистка от следов краски, клея, затирки</li><li>Чистка пола роторной машиной</li></ul></div><div class="pr2"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3l7 7-4 4-7-7zM10 7L3 14l4 4 7-7"/></svg><br><span>ФОТО «ДО / ПОСЛЕ»<br>вставим ваши работы</span></div></div></div>
 </div></section>
 
-<section id="calc" style="background:#fff"><div class="w"><span class="eyebrow">Расчёт</span><h2>Соберите свою уборку и увидите цену</h2><p class="sub">Отметьте дополнительные работы. Цены из вашего прайса, итог ориентировочный.</p>
-<div class="calc"><div><div class="pills" data-t2><button class="pill" data-k="2000" data-m="0">Экспресс</button><button class="pill on" data-k="4000" data-m="0">Стандартная</button><button class="pill" data-k="0" data-m="300">Генеральная</button><button class="pill" data-k="0" data-m="600">После ремонта</button></div>
-<div class="row"><span>Площадь</span><b><span data-a2>54</span> м²</b></div><input class="rng" type="range" min="20" max="200" value="54" data-r2>
-<div class="opts" data-o>
-<label class="opt"><input type="checkbox" data-p="500"><span>Мойка холодильника</span><em>500 ₽</em></label>
-<label class="opt"><input type="checkbox" data-p="500"><span>Мытьё духовки</span><em>500 ₽</em></label>
-<label class="opt"><input type="checkbox" data-p="250"><span>Мытьё микроволновой печи</span><em>250 ₽</em></label>
-<label class="opt"><input type="checkbox" data-p="1500"><span>Генеральная уборка кухни</span><em>от 1 500 ₽</em></label>
-<label class="opt"><input type="checkbox" data-p="1200"><span>Генеральная уборка санузла</span><em>1 200 ₽</em></label>
-<label class="opt"><input type="checkbox" data-p="350"><span>Снятие и развеска штор</span><em>350 ₽/полотно</em></label>
-<label class="opt"><input type="checkbox" data-p="250"><span>Мойка радиатора</span><em>250 ₽</em></label>
-<label class="opt"><input type="checkbox" data-p="300"><span>Протирка светильников</span><em>300 ₽</em></label>
-</div></div>
-<div class="card" style="position:sticky;top:90px"><div class="row"><span>Тариф</span><b data-tn>Стандартная</b></div><div class="row" style="margin-top:8px"><span>Дополнительно</span><b data-ac>0 ₽</b></div>
-<div class="sum"><div><small>ИТОГО ОРИЕНТИРОВОЧНО</small><b>от <span data-t>4 000</span> ₽</b></div></div><a class="btn b1" style="width:100%" href="#zayavka">Отправить расчёт мастеру</a><p style="font-size:13px;color:var(--mu);margin-top:12px">Точную цену назовём после короткого звонка. Выезд и консультация бесплатно.</p></div></div></div></section>
+<section id="calc" style="background:#fff"><div class="w"><span class="eyebrow">Расчёт</span><h2>Соберите уборку и увидите цену</h2><p class="sub">Площадь, комнаты, нужные работы. Цена считается сразу, заявка уходит мастеру в Telegram.</p><div id="ulc-calc" style="margin-top:34px"></div></div></section>
 
 <section id="kak"><div class="w"><span class="eyebrow">Как работаем</span><h2>Четыре шага до чистой квартиры</h2>
 <div class="grid4"><div class="st"><div class="n">01</div><h4>Заявка</h4><p>Звоните или оставьте заявку на сайте</p></div><div class="st"><div class="n">02</div><h4>Уточняем детали</h4><p>Специалист связывается с вами и называет цену</p></div><div class="st"><div class="n">03</div><h4>Приезжаем вовремя</h4><p>В назначенное время, с оборудованием</p></div><div class="st"><div class="n">04</div><h4>Принимаете работу</h4><p>Проверяете результат вместе с мастером</p></div></div></div></section>
@@ -127,7 +113,7 @@ body:not(.static) .rv-i{animation:u .7s both}@keyframes u{from{opacity:0;transfo
 
 <section id="zayavka" class="dk"><div class="w ct"><div><span class="eyebrow" style="color:#5fd4d0">Контакты</span><h2>Оставьте заявку, перезвоним в течение дня</h2>
 <div class="ci"><div><span style="color:#5fd4d0">☎</span><p><b>+7 (8422) 92-96-86</b><span>Позвоните, если удобнее</span></p></div><div><span style="color:#5fd4d0">✉</span><p><b>zakaz@ulclean.ru</b><span>Для заявок и вопросов</span></p></div><div><span style="color:#5fd4d0">⌂</span><p><b>г. Ульяновск, Московское шоссе, 32с1, офис 33</b><span>Выезжаем по всему городу</span></p></div></div></div>
-<form class="card" onsubmit="event.preventDefault();this.querySelector('.msg').style.display='block'"><h3 style="font:800 22px Inter;color:var(--ink)">Заказать уборку</h3><input type="text" placeholder="Ваше имя" aria-label="Имя"><input type="tel" placeholder="Телефон" aria-label="Телефон"><button class="btn b1" type="submit">Отправить заявку</button><p class="msg">Это прототип: в рабочей версии заявка уйдёт вам в мессенджер и на почту.</p><p style="font-size:12px;color:var(--mu)">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p></form></div></section>
+<form class="card" onsubmit="event.preventDefault();var f=this,m=f.querySelector('.msg'),i=f.querySelectorAll('input');(window.ULC?ULC.send(i[0].value,i[1].value):Promise.resolve({demo:1})).then(function(r){m.textContent=r.demo?'Прототип: так заявка (с вашим расчётом) придёт в Telegram.':'Заявка отправлена. Перезвоним в течение дня.';m.style.display='block'})"><h3 style="font:800 22px Inter;color:var(--ink)">Заказать уборку</h3><input type="text" placeholder="Ваше имя" aria-label="Имя"><input type="tel" placeholder="Телефон" aria-label="Телефон"><button class="btn b1" type="submit">Отправить заявку</button><p class="msg"></p><p style="font-size:12px;color:var(--mu)">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p></form></div></section>
 <footer><div class="w">© UlClean, Ульяновск · Прототип сайта для согласования</div></footer>
 <div class="bar"><a class="btn b2" href="tel:+78422929686">Позвонить</a><a class="btn b1" href="#calc">Рассчитать цену</a></div>
 <script>
@@ -138,16 +124,5 @@ const hs=document.querySelector('[data-t]'),hr=document.querySelector('[data-r]'
 let hk=4000,hm=0;
 function hu(){ha.textContent=hr.value;hsum.textContent=fm(calc(0,hk,hm,+hr.value))}
 hs.addEventListener('click',e=>{const b=e.target.closest('.pill');if(!b)return;hs.querySelectorAll('.pill').forEach(x=>x.classList.remove('on'));b.classList.add('on');hk=+b.dataset.k;hm=+b.dataset.m;hu()});hr.oninput=hu;hu();
-const s2=document.querySelector('[data-t2]'),r2=document.querySelector('[data-r2]');let k2=4000,m2=0,tn='Стандартная';
-function u2(){document.querySelector('[data-a2]').textContent=r2.value;let ad=0;document.querySelectorAll('[data-o] input:checked').forEach(i=>ad+=+i.dataset.p);
-document.querySelector('[data-ac]').textContent=fm(ad)+' ₽';document.querySelector('[data-tn]').textContent=tn;document.querySelector('[data-t]:not(.pills)')}
-const tt=document.querySelector('.calc [data-t]');
-function u3(){document.querySelector('[data-a2]').textContent=r2.value;let ad=0;document.querySelectorAll('[data-o] input:checked').forEach(i=>ad+=+i.dataset.p);
-document.querySelector('[data-ac]').textContent=fm(ad)+' ₽';document.querySelector('[data-tn]').textContent=tn;document.querySelector('.calc .sum span[data-t]')}
-document.querySelectorAll('.calc .sum b span')[0].setAttribute('id','tot');
-function up(){document.querySelector('[data-a2]').textContent=r2.value;let ad=0;document.querySelectorAll('[data-o] input:checked').forEach(i=>ad+=+i.dataset.p);
-document.querySelector('[data-ac]').textContent=fm(ad)+' ₽';document.querySelector('[data-tn]').textContent=tn;document.getElementById('tot').textContent=fm(calc(0,k2,m2,+r2.value)+ad)}
-s2.addEventListener('click',e=>{const b=e.target.closest('.pill');if(!b)return;s2.querySelectorAll('.pill').forEach(x=>x.classList.remove('on'));b.classList.add('on');k2=+b.dataset.k;m2=+b.dataset.m;tn=b.textContent;up()});
-r2.oninput=up;document.querySelectorAll('[data-o] input').forEach(i=>i.onchange=up);up();
 document.querySelector('[data-tabs]').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('[data-pn]').forEach(p=>p.classList.toggle('on',p.dataset.pn===b.dataset.p))});
-</script></body></html>
+</script><script>window.ULC_CONFIG={endpoint:""}</script><script src="../shared/ulc-calc.js"></script></body></html>

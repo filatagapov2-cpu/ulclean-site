@@ -1,0 +1,43 @@
+#ulc-calc{--bg:#fff;--ink:#0b2535;--mu:#56707f;--acc:#0e9aa7;--accs:#d8f1ef;--btn:#ffb020;--btnt:#2a1d00;--ln:#dbe7ec;--card:#f3f8fa;--r:14px;--ff:Inter,system-ui,sans-serif;font-family:var(--ff);color:var(--ink)}
+#ulc-calc *{box-sizing:border-box}
+#ulc-calc .uc{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:start}
+#ulc-calc .uc-l>section{margin-bottom:26px}
+#ulc-calc h4{font:700 12px var(--ff);letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin:0 0 10px}
+#ulc-calc .uc-pills{display:flex;flex-wrap:wrap;gap:8px}
+#ulc-calc .uc-pill,#ulc-calc .uc-chip{border:1.5px solid var(--ln);background:#fff;color:var(--ink);padding:11px 16px;border-radius:calc(var(--r) - 2px);font:600 15px var(--ff);cursor:pointer;transition:.15s;min-height:44px}
+#ulc-calc .uc-pill.on,#ulc-calc .uc-chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+#ulc-calc .uc-pill small{display:block;font-weight:500;font-size:12px;opacity:.75;margin-top:2px}
+#ulc-calc .uc-sl{display:flex;align-items:center;gap:16px}
+#ulc-calc input[type=range]{flex:1;accent-color:var(--acc);height:28px}
+#ulc-calc .uc-num{min-width:92px;text-align:right;font:800 28px var(--ff);letter-spacing:-.02em}
+#ulc-calc .uc-num span{font-size:15px;font-weight:600;color:var(--mu)}
+#ulc-calc .uc-st{display:flex;align-items:center;gap:6px}
+#ulc-calc .uc-st button{width:40px;height:40px;border-radius:10px;border:1.5px solid var(--ln);background:#fff;font:700 20px var(--ff);cursor:pointer;color:var(--ink)}
+#ulc-calc .uc-st b{min-width:26px;text-align:center;font-size:18px}
+#ulc-calc .uc-two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#ulc-calc .uc-rowi{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1.5px solid var(--ln);border-radius:calc(var(--r) - 2px);margin-bottom:8px;background:#fff;cursor:pointer}
+#ulc-calc .uc-rowi.on{border-color:var(--acc);background:var(--accs)}
+#ulc-calc .uc-rowi input{accent-color:var(--acc);width:20px;height:20px;flex:none}
+#ulc-calc .uc-rowi .uc-t{flex:1;font-weight:600;font-size:15px;line-height:1.3}
+#ulc-calc .uc-rowi .uc-t small{display:block;font-weight:500;color:var(--mu);font-size:12px}
+#ulc-calc .uc-rowi .uc-p{font-weight:700;white-space:nowrap;font-size:14px}
+#ulc-calc .uc-rowi .uc-st{margin-left:6px}
+#ulc-calc .uc-sum{position:sticky;top:90px;background:var(--card);border:1.5px solid var(--ln);border-radius:calc(var(--r) + 4px);padding:24px}
+#ulc-calc .uc-ln{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:6px 0;border-bottom:1px dashed var(--ln)}
+#ulc-calc .uc-ln span:last-child{font-weight:700;white-space:nowrap}
+#ulc-calc .uc-tot{display:flex;justify-content:space-between;align-items:baseline;margin:16px 0 4px}
+#ulc-calc .uc-tot small{font:700 11px var(--ff);letter-spacing:.14em;color:var(--mu)}
+#ulc-calc .uc-tot b{font:800 38px var(--ff);letter-spacing:-.03em}
+#ulc-calc .uc-note{font-size:12px;color:var(--mu);line-height:1.45;margin:6px 0 14px}
+#ulc-calc input[type=text],#ulc-calc input[type=tel],#ulc-calc textarea{width:100%;height:50px;border:1.5px solid var(--ln);border-radius:calc(var(--r) - 2px);padding:0 14px;font:500 16px var(--ff);margin-bottom:10px;background:#fff;color:var(--ink)}
+#ulc-calc .uc-go{width:100%;height:54px;border:0;border-radius:var(--r);background:var(--btn);color:var(--btnt);font:800 16px var(--ff);cursor:pointer}
+#ulc-calc .uc-go[disabled]{opacity:.6}
+#ulc-calc .uc-ok{display:none;margin-top:14px}
+#ulc-calc .uc-ok.show{display:block}
+#ulc-calc .uc-tg{background:#e7f1f9;border-radius:14px;padding:14px 16px;font:14px/1.5 system-ui,sans-serif;color:#0f2b3d;white-space:pre-wrap;border-left:4px solid #2aabee}
+#ulc-calc .uc-tgh{font:700 12px var(--ff);letter-spacing:.1em;color:#2178a8;margin-bottom:8px}
+@media(max-width:900px){#ulc-calc .uc{grid-template-columns:1fr}#ulc-calc .uc-sum{position:static}#ulc-calc .uc-two{grid-template-columns:1fr}}
+#ulc-calc .uc-l>section{padding:0}
+#ulc-calc .uc-sum form{display:block;margin:0;padding:0}
+#ulc-calc .uc-sum input[type=text],#ulc-calc .uc-sum input[type=tel]{display:block;width:100%!important;max-width:none!important;margin:0 0 10px!important;box-sizing:border-box}
+#ulc-calc .uc-go{display:block;width:100%!important;margin:0!important;padding:0 12px}
