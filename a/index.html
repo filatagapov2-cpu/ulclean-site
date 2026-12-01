@@ -74,7 +74,20 @@ footer{background:#071a26;color:#7d98a6;font-size:14px;padding:26px 0}
 .bar .btn{height:50px;padding:0}body{padding-bottom:70px}.opts{grid-template-columns:1fr}.kp{gap:22px}.lead{font-size:17px}}
 @media(max-width:520px){.grid4{grid-template-columns:1fr}.logo{font-size:20px}.ph b{font-size:14px}}
 body:not(.static) .rv-i{animation:u .7s both}@keyframes u{from{opacity:0;transform:translateY(14px)}}
-</style><link rel="stylesheet" href="../shared/ulc-calc.css"></head><body>
+</style><link rel="stylesheet" href="../shared/ulc-calc.css"><style id="hero-fix">
+.proto{display:none!important}
+nav a,.ph .btn,.logo small{white-space:nowrap}
+nav{gap:clamp(14px,2vw,28px)}
+.hero{padding:clamp(44px,9vh,100px) 0 clamp(40px,7vh,76px)}
+@media(min-width:901px){.hero .hg{min-height:min(560px,calc(100vh - 190px))}}
+.hero h1{font-size:clamp(36px,4.5vw,58px);line-height:1.06;text-wrap:balance}.hero .hg>div:first-child{min-width:0}
+.hero .lead{font-size:clamp(17px,1.5vw,20px);max-width:540px}
+@media(max-width:1060px){nav{display:none}.logo small{display:none}}
+@media(max-width:1060px) and (min-width:901px){.ph .btn{display:inline-flex}}
+@media(max-width:900px){.hg{gap:28px}.hero h1{font-size:clamp(34px,9vw,46px)}}
+@media(max-width:560px){.hero .ey,.hero .eyebrow{letter-spacing:.1em;font-size:11px}.cta{flex-direction:column;gap:10px;margin:22px 0}.cta .btn{width:100%;flex:none;white-space:nowrap}.facts{justify-content:space-between;gap:12px}.facts b,.facts div b{font-size:26px}}
+</style>
+</head><body>
 <div class="proto">ПРОТОТИП · ВАРИАНТ А</div>
 <header><div class="w hd"><a class="logo" href="#"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18 9l-4.2 1.6L12 15l-1.8-4.4L6 9l4.2-1.4z"/><path d="M18.5 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></i>UlClean</a>
 <nav><a href="#uslugi">Услуги</a><a href="#calc">Расчёт</a><a href="#kak">Как работаем</a><a href="#otz">Отзывы</a><a href="#zayavka">Контакты</a></nav>
